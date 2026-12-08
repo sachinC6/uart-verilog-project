@@ -46,3 +46,7 @@ The generated `uart.vcd` file can be viewed using EPWave to observe the serial t
 Simulation results will be added after successful execution and verification of all test cases.
 
 A waveform screenshot will also be included after successful simulation.
+
+## Simulation Waveform
+
+![UART Simulation Waveform](uart_waveform.jpeg)
